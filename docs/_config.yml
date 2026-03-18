@@ -1,3 +1,11 @@
 title: Mockify Docs
 description: AI-powered PDF to Quiz App
-theme: just-the-docs
+
+remote_theme: just-the-docs/just-the-docs
+
+plugins:
+  - jekyll-remote-theme
+
+# Optional but recommended
+nav_enabled: true
+search_enabled: true
