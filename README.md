@@ -2,6 +2,8 @@
 
 **Mockify** is an AI-powered Flutter app that turns PDFs into interactive quizzes, helping you generate mock exams instantly and study anywhere.
 
+[Project Documentation](https://coderold.github.io/Mockify/)
+
 ---
 
 ## 🚀 Features
@@ -34,4 +36,4 @@
 
 ## 🎯 Status
 
-Currently in **MVP development** — focused on core quiz generation and review features.
+Currently in Development!
