@@ -1,17 +1,37 @@
-# mockify
+# 📱 Mockify
 
-A new Flutter project.
+**Mockify** is an AI-powered Flutter app that turns PDFs into interactive quizzes, helping you generate mock exams instantly and study anywhere.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+* 📄 Upload PDF handouts or notes
+* 🤖 Generate quizzes using AI
+* 🧠 Interactive quiz mode with instant feedback
+* 💾 Save quizzes and review them anytime
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠 Tech Stack
+
+* Flutter (Web + Android)
+* Hive (local storage)
+* File Picker
+* HTTP (API calls)
+* AI API (e.g., OpenAI)
+
+---
+
+## ⚙️ How It Works
+
+1. Upload a PDF
+2. AI generates quiz questions
+3. Take the quiz in-app
+4. Save and review anytime
+
+---
+
+## 🎯 Status
+
+Currently in **MVP development** — focused on core quiz generation and review features.
